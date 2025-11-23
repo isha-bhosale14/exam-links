@@ -10,3 +10,25 @@ sudo apt install trivy
 sudo trivy image python:3.4-alpine
 sudo trivy image --severity HIGH python:3.4-alpines
 
+#REVERSE ENGINEERING
+sudo apt-get upgrade
+sudo apt install binutils
+>IN FIREFOX OF KALI
+snaptube link:- https://www.snaptube.com/download-snaptube/
+zarchiver link:- https://apkpure.net/zarchiver-2025/ru.zdevs.zarchiver/download#google_vignette
+>IN KALI LINUX
+wget https://www.snaptube.com/download-snaptube/
+wget https://apkpure.net/zarchiver-2025/ru.zdevs.zarchiver/download#google_vignette
+ls 
+mv apktool_2.12.1.jar apktool.jar
+sudo mv apktool apktool.jar /usr/local/bin
+cd /usr/local/bin
+ls
+cd 
+cd Downloads
+ls
+chmod 777 Snaptube_20250828.apk 
+apktool d -f Snaptube_20250828.apk
+chmod 777 ru.zdevs.zarchiver_1.0.10.apk
+apktool d -f ru.zdevs.zarchiver_1.0.10.apk
+
